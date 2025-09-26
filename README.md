@@ -3,7 +3,7 @@
 
 ## Folder Structure
 ```
-
+```
 ├── 📁 app/
 │ ├── 🎨 globals.css
 │ ├── 📄 layout.tsx
@@ -25,7 +25,7 @@
 ├── 📁 styles/
 │ └── 🎨 globals.css
 ├── 📖 README.md
-
+```
 ````
 
 ---
